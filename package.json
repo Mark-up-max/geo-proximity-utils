@@ -1,0 +1,24 @@
+{
+  "name": "geo-proximity-utils",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript utilities for browser geolocation, Haversine distance calculation, proximity sorting, and formatting.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "geolocation",
+    "haversine",
+    "distance",
+    "proximity",
+    "typescript"
+  ],
+  "author": "Mark William Enguene Mbala <markmbala027@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
